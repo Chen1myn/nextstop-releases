@@ -30,6 +30,13 @@
 
 ![连接后上传简历](03-resume.png)
 
+## 快匹配岗位卡演示
+
+下面使用虚构岗位。打开「快匹配」后，可以先看匹配理由、命中项和评分。点击「看 JD」展开岗位原文和招呼语。Windows 和 Mac 新版都走这条界面路径。
+
+![快匹配示例岗位卡](05-demo-card.png)
+
+![查看示例岗位的 JD 和招呼语](06-demo-jd.png)
 ## Mac 构建包
 
 解压后，在 Mac 终端进入目录运行：
@@ -40,3 +47,4 @@ bash build-macos.sh x64     # Intel
 ```
 
 脚本会下载固定版本的 Electron 和 Codex CLI，核对哈希，组装应用、执行临时签名，并在 `dist` 输出对应架构的 Preview ZIP。包内 README 也记录了使用 Developer ID 与 Apple 公证配置的构建方式。这是发给打包人员的版本。应用页面与上方 Mac 预览版一致，构建脚本尚待 Mac 实机运行验证。
+
