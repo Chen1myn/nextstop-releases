@@ -25,7 +25,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 <a name="blind-demo"></a>
 
-## <img src="demo/home-blind.png" width="36" height="36" align="absmiddle" alt=""> 闭眼投 · 适合纯粹的懒逼
+## <img src="demo/home-blind.png" width="46" height="46" align="absmiddle" alt=""> 闭眼投 · 适合纯粹的懒逼
 
 选好这轮投几家，剩下全交给 Agent。找岗位、查公司、核对招聘者、发招呼语，一条龙。每确认发出一条，画面里的 HR 就挨一坨像素屎。你只管已读不回，我这边还有一百斤库存。
 
@@ -35,7 +35,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 <a name="quick-demo"></a>
 
-## <img src="demo/home-match.png" width="36" height="36" align="absmiddle" alt=""> 快匹配 · 这是我最后的精力了，JoJo！
+## <img src="demo/home-match.png" width="46" height="46" align="absmiddle" alt=""> 快匹配 · 这是我最后的精力了，JoJo！
 
 把找实习刷成 Tinder。左滑不合适，右滑直接打招呼。心动但还想看看，可以先翻 JD，核一下匹配理由和开场白。
 
