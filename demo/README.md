@@ -2,6 +2,8 @@
 
 下方图片来自安装包中的真实界面资源，由 Windows 上的浏览器渲染。Mac 的登录操作使用模拟接口和空白档案。演示没有连接真实 Codex 或 BOSS 账号，也没有投递岗位。
 
+![首次使用动图，连接 Codex 后进入简历导入页](first-run.gif)
+
 ## Windows x64 安装版
 
 1. 下载并打开 `NextStop-Setup-x64.exe`，跟随向导安装。缺少 WebView2 时，向导会尝试安装微软官方运行时。
@@ -34,9 +36,16 @@
 
 下面使用虚构岗位。打开「快匹配」后，可以先看匹配理由、命中项和评分。点击「看 JD」展开岗位原文和招呼语。Windows 和 Mac 新版都走这条界面路径。
 
+![快匹配动图，从首页进入岗位卡并打开 JD](quick-match.gif)
+
+<details>
+<summary>查看岗位卡与 JD 的静态截图</summary>
+
 ![快匹配示例岗位卡](05-demo-card.png)
 
 ![查看示例岗位的 JD 和招呼语](06-demo-jd.png)
+
+</details>
 ## Mac 构建包
 
 解压后，在 Mac 终端进入目录运行：
@@ -47,4 +56,3 @@ bash build-macos.sh x64     # Intel
 ```
 
 脚本会下载固定版本的 Electron 和 Codex CLI，核对哈希，组装应用、执行临时签名，并在 `dist` 输出对应架构的 Preview ZIP。包内 README 也记录了使用 Developer ID 与 Apple 公证配置的构建方式。这是发给打包人员的版本。应用页面与上方 Mac 预览版一致，构建脚本尚待 Mac 实机运行验证。
-
