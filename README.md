@@ -7,8 +7,16 @@
   <a href="demo/README.md">使用说明</a>
 </p>
 
+## 片头 · 闭眼投
+
 <p align="center">
-  <img src="demo/quick-match.gif" width="864" alt="快匹配演示，从首页进入岗位卡，查看匹配评分，再展开岗位描述和招呼语">
+  <img src="demo/blind-apply.gif" width="864" alt="闭眼投演示，模拟确认发出后，投掷道具击中 HR 并触发飞溅特效">
+</p>
+
+## 快匹配
+
+<p align="center">
+  <img src="demo/quick-match.gif" width="864" alt="快匹配演示，进场时卡片和评分依次弹出，左拖预览不要特效，右拖预览投递特效">
 </p>
 
 ## 下载
