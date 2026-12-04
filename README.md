@@ -1,5 +1,5 @@
 <h1 align="center">下一站</h1>
-<p align="center">下一站用 Agent 自动找岗位、标出与你简历匹配的地方，帮你更快决定投什么。</p>
+<p align="center">下一站用Multi Agent 自动找岗位、标出与你简历匹配的地方，帮你更快决定投什么。</p>
 <p align="center">有两种投递方式。<strong>闭眼投</strong>交给 AI 筛选岗位并发招呼语，<strong>快匹配</strong>由你刷卡挑岗位，挑中再投。</p>
 
 <p align="center">
