@@ -30,7 +30,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 选好这轮投几家，剩下全交给 Agent。找岗位、查公司、核对招聘者、发招呼语，一条龙。每确认发出一条，画面里的 HR 就挨一坨像素屎。你只管已读不回，我这边还有一百斤库存。
 
 <p align="center">
-  <img src="demo/blind-apply.gif" width="864" alt="闭眼投演示，从鼠标点击进入、翻页找岗位到核对发送、显示本轮统计">
+  <img src="demo/blind-apply.gif" width="864" alt="闭眼投演示，大号鼠标指针依次点击闭眼投和选择 1 家，然后展示后台翻页、核对发送和本轮统计">
 </p>
 
 <a name="quick-demo"></a>
