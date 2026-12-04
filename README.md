@@ -44,15 +44,15 @@ macOS 预览版首次安装需要联网，尚待 Mac 实机验证。各发布页
 
 </details>
 
-## 首次使用
+## 使用教程
 
-<details>
-<summary>播放动图 · 连接 Codex 与导入简历</summary>
+1. 下载对应系统的安装包，安装后打开「下一站」。
+2. 登录自己的 Codex 账号，回到应用点「连接 Codex」。
+3. 上传简历或粘贴正文，选择求职方向和城市。
+4. 第一次使用 BOSS 功能时，按提示登录自己的 BOSS 账号，再开始闭眼投或快匹配。
 
 <p align="center">
   <img src="demo/first-run.gif" width="864" alt="首次使用演示，打开登录入口、连接 Codex，再进入简历导入页">
 </p>
 
-</details>
-
-[查看逐版使用说明与演示](demo/README.md)。动图使用模拟登录和虚构岗位。
+[查看各版本的安装细节与演示](demo/README.md)。动图使用模拟登录和虚构岗位。
