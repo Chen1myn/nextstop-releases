@@ -1,5 +1,6 @@
 <p align="center"><img src="demo/app-icon.png" alt="下一站 App 图标" width="80" height="80"></p>
 <h1 align="center">下一站</h1>
+<p align="center"><strong>全流程 AI 自动化投简历</strong></p>
 
 Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时借鉴投行调研的路子，小公司也尽量把公开资料翻个底朝天。碰到值得投的岗位，就用「苏神式」话术，从你真做过的事里挑两句跟 HR 打招呼。
 
@@ -11,6 +12,19 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 **当前版本需要搭配 Codex 使用。** Claude、WorkBuddy 和独立 API 接入仍在开发中。
 
+<p align="center">
+  <img src="demo/agent-flow.gif" width="864" alt="自动投递流程依次点亮搜索、评分、匹配和发招呼语">
+</p>
+
+<p align="center">
+  <a href="#blind-demo">闭眼投演示</a> ·
+  <a href="#quick-demo">快匹配演示</a> ·
+  <a href="#token-用量">Token 用量</a> ·
+  <a href="#使用教程">使用教程</a>
+</p>
+
+<a name="blind-demo"></a>
+
 ## 闭眼投 · 适合纯粹的懒逼
 
 选好这轮投几家，剩下全交给 Agent。找岗位、查公司、核对招聘者、发招呼语，一条龙。每确认发出一条，画面里的 HR 就挨一坨像素屎。你只管已读不回，我这边还有一百斤库存。
@@ -18,6 +32,8 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 <p align="center">
   <img src="demo/blind-apply.gif" width="864" alt="闭眼投演示，从鼠标点击进入、翻页找岗位到核对发送、显示本轮统计">
 </p>
+
+<a name="quick-demo"></a>
 
 ## 快匹配 · 还有一点动力的人（约炮大师）
 
