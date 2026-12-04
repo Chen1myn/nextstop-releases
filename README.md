@@ -25,7 +25,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 <a name="blind-demo"></a>
 
-## <img src="demo/home-blind.png" width="32" height="32" align="absmiddle" alt=""> 闭眼投 · 适合纯粹的懒逼
+## <img src="demo/home-blind.png" width="36" height="36" align="absmiddle" alt=""> 闭眼投 · 适合纯粹的懒逼
 
 选好这轮投几家，剩下全交给 Agent。找岗位、查公司、核对招聘者、发招呼语，一条龙。每确认发出一条，画面里的 HR 就挨一坨像素屎。你只管已读不回，我这边还有一百斤库存。
 
@@ -35,7 +35,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 <a name="quick-demo"></a>
 
-## <img src="demo/home-match.png" width="32" height="32" align="absmiddle" alt=""> 快匹配 · 这是我最后的精力了，JoJo！
+## <img src="demo/home-match.png" width="36" height="36" align="absmiddle" alt=""> 快匹配 · 这是我最后的精力了，JoJo！
 
 把找实习刷成 Tinder。左滑不合适，右滑直接打招呼。心动但还想看看，可以先翻 JD，核一下匹配理由和开场白。
 
@@ -45,12 +45,12 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <img src="demo/quick-match.gif" alt="快匹配演示，卡片弹出，左右拖动预览特效">
 </p>
 
-### 滑动偏好
+### 偏好会跟着你的使用被记下来
 
-你右滑想投哪些、左滑跳过哪些，Agent 会定期总结成偏好，用到下一批岗位的搜索和打分里。越刷，越知道该给你找什么。顶部的「偏好」也可以手动调整。
+不用单独填一份偏好。你左滑跳过、右滑想投，Agent 会把这些选择记下来，收成你的偏好，用到后面的搜索和打分里。用得越多，它越知道该给你找什么。想改的话，顶部的「偏好」也能直接调。
 
 <p align="center">
-  <img src="demo/swipe-preferences.gif" alt="滑动偏好面板，显示已滑岗位和学到的偏好，并在同一画面更新偏好">
+  <img src="demo/swipe-preferences.gif" alt="偏好面板，显示已经滑过的岗位和 Agent 记下的偏好，并在同一画面更新">
 </p>
 
 ### 自定义 Prompt
