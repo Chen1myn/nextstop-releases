@@ -1,4 +1,6 @@
+<p align="center"><img src="demo/app-icon.png" alt="下一站 App 图标" width="80" height="80"></p>
 <h1 align="center">下一站</h1>
+
 Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时借鉴投行调研的路子，小公司也尽量把公开资料翻个底朝天。碰到值得投的岗位，就用「苏神式」话术，从你真做过的事里挑两句跟 HR 打招呼。
 
 <p align="center">
@@ -6,6 +8,8 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <a href="https://github.com/Chen1myn/nextstop-releases/releases/download/v2026.12.4-macos-preview/NextStop-macOS-Installer.zip">macOS 下载</a> ·
   <a href="demo/README.md">使用说明</a>
 </p>
+
+**当前版本需要搭配 Codex 使用。** Claude、WorkBuddy 和独立 API 接入仍在开发中。
 
 ## 闭眼投 · 适合纯粹的懒逼
 
@@ -21,12 +25,34 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 你右滑想投哪些、左滑跳过哪些，Agent 会定期总结成偏好，用到下一批岗位的搜索和打分里。越刷，越知道该给你找什么。顶部的「偏好」也可以手动调整。
 
-想自己调教 Agent，可以在设置里点「编辑嵌套 Prompt」，修改简历分析和求职建议各步骤的提示词，还能导出复用。
-
 已经有朋友催我加购物车了，考虑以后做成隐藏款。毕竟都来刷卡了，还是有人想先收藏、再货比三家。
 
 <p align="center">
-  <img src="demo/quick-match.gif" width="864" alt="快匹配演示，进场时卡片和评分依次弹出，左拖预览不要特效，右拖预览投递特效">
+  <img src="demo/quick-match.gif" width="864" alt="快匹配演示，卡片弹出，左右拖动预览特效，再打开滑动偏好并更新">
+</p>
+
+### 自定义 Prompt
+
+想自己调教 Agent，可以在设置里点「编辑嵌套 Prompt」，修改简历分析和求职建议各步骤的提示词，还能导出复用。
+
+<p align="center">
+  <img src="demo/edit-prompt.gif" width="864" alt="在设置中打开编辑嵌套 Prompt，修改提示词并找到导出按钮">
+</p>
+
+## Token 用量
+
+点击顶部的「Token」，可以按时间看总量、按任务看平均用量，也可以展开调用明细，一条一条看。
+
+| 单次调用 | 本机测试样本的典型用量 | 按应用内标准档折算 |
+| --- | ---: | ---: |
+| 岗位判断 | 约 1.73 万 Token | 约 $0.019 |
+| 公司资料查找 | 约 11.06 万 Token | 约 $0.084 |
+| 来源复核 | 约 1.81 万 Token | 约 $0.013 |
+
+以上取自本机有用量记录的已完成调用，按各类 Token 排序取中间样本。一次调用可能处理多个岗位，实际用量随任务、网页内容和缓存变化。美元金额是应用内折算值，Plus 实际使用以账户用量和账单为准。
+
+<p align="center">
+  <img src="demo/token-usage.gif" width="864" alt="Token 用量演示，从总用量和分类平均值切换到单次岗位判断的输入、输出和估算费用">
 </p>
 
 ## 下载
@@ -59,4 +85,4 @@ macOS 预览版首次安装需要联网，尚待 Mac 实机验证。各发布页
   <img src="demo/first-run.gif" width="864" alt="首次使用演示，打开登录入口、连接 Codex，再进入简历导入页">
 </p>
 
-[查看各版本的安装细节与演示](demo/README.md)。动图使用模拟登录和虚构岗位。
+[查看各版本的安装细节与演示](demo/README.md)。动图使用模拟登录和虚构岗位。Token 演示使用匿名用量样例。
