@@ -39,12 +39,18 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 
 把找实习刷成 Tinder。左滑不合适，右滑直接打招呼。心动但还想看看，可以先翻 JD，核一下匹配理由和开场白。
 
-你右滑想投哪些、左滑跳过哪些，Agent 会定期总结成偏好，用到下一批岗位的搜索和打分里。越刷，越知道该给你找什么。顶部的「偏好」也可以手动调整。
-
 已经有朋友催我加购物车了，考虑以后做成隐藏款。毕竟都来刷卡了，还是有人想先收藏、再货比三家。
 
 <p align="center">
-  <img src="demo/quick-match.gif" width="864" alt="快匹配演示，卡片弹出，左右拖动预览特效，再打开滑动偏好并更新">
+  <img src="demo/quick-match.gif" alt="快匹配演示，卡片弹出，左右拖动预览特效">
+</p>
+
+### 滑动偏好
+
+你右滑想投哪些、左滑跳过哪些，Agent 会定期总结成偏好，用到下一批岗位的搜索和打分里。越刷，越知道该给你找什么。顶部的「偏好」也可以手动调整。
+
+<p align="center">
+  <img src="demo/swipe-preferences.gif" alt="滑动偏好面板，显示已滑岗位和学到的偏好，并在同一画面更新偏好">
 </p>
 
 ### 自定义 Prompt
@@ -52,7 +58,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 想自己调教 Agent，可以在设置里点「编辑嵌套 Prompt」，修改简历分析和求职建议各步骤的提示词，还能导出复用。
 
 <p align="center">
-  <img src="demo/edit-prompt.gif" width="864" alt="在设置中打开编辑嵌套 Prompt，修改提示词并找到导出按钮">
+  <img src="demo/edit-prompt.gif" alt="在编辑嵌套 Prompt 页面直接修改提示词">
 </p>
 
 ## Token 用量
@@ -68,7 +74,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
 以上取自本机有用量记录的已完成调用，按各类 Token 排序取中间样本。一次调用可能处理多个岗位，实际用量随任务、网页内容和缓存变化。美元金额是应用内折算值，Plus 实际使用以账户用量和账单为准。
 
 <p align="center">
-  <img src="demo/token-usage.gif" width="864" alt="Token 用量演示，从总用量和分类平均值切换到单次岗位判断的输入、输出和估算费用">
+  <img src="demo/token-usage.gif" alt="Token 用量面板，直接显示总量、分类平均值和单次岗位判断的费用">
 </p>
 
 ## 下载
