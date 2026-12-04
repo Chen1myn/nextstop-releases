@@ -45,7 +45,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <img src="demo/quick-match.gif" alt="快匹配演示，卡片弹出，左右拖动预览特效">
 </p>
 
-### 偏好会跟着你的使用被记下来
+### <img src="demo/home-prefs.png" width="66" height="66" align="absmiddle" alt=""> 偏好会跟着你的使用被记下来
 
 不用单独填一份偏好。你左滑跳过、右滑想投，Agent 会把这些选择记下来，收成你的偏好，用到后面的搜索和打分里。用得越多，它越知道该给你找什么。想改的话，顶部的「偏好」也能直接调。
 
@@ -53,7 +53,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <img src="demo/swipe-preferences.gif" alt="偏好面板，显示已经滑过的岗位和 Agent 记下的偏好，并在同一画面更新">
 </p>
 
-### 自定义 Prompt
+### <img src="demo/home-prompt.png" width="66" height="66" align="absmiddle" alt=""> 自定义 Prompt
 
 想自己调教 Agent，可以在设置里点「编辑嵌套 Prompt」，修改简历分析和求职建议各步骤的提示词，还能导出复用。
 
@@ -61,7 +61,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <img src="demo/edit-prompt.gif" alt="在编辑嵌套 Prompt 页面直接修改提示词">
 </p>
 
-## Token 用量
+## <img src="demo/home-token.png" width="66" height="66" align="absmiddle" alt=""> Token 用量
 
 点击顶部的「Token」，可以按时间看总量、按任务看平均用量，也可以展开调用明细，一条一条看。
 
@@ -77,7 +77,7 @@ Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时�
   <img src="demo/token-usage.gif" alt="Token 用量面板，直接显示总量、分类平均值和单次岗位判断的费用">
 </p>
 
-## 下载
+## <img src="demo/home-download.png" width="66" height="66" align="absmiddle" alt=""> 下载
 
 | 版本 | 下载 | 怎么打开 |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ macOS 预览版首次安装需要联网，尚待 Mac 实机验证。各下载包
 
 </details>
 
-## 使用教程
+## <img src="demo/home-guide.png" width="66" height="66" align="absmiddle" alt=""> 使用教程
 
 1. 下载对应系统的安装包，安装后打开「下一站」。
 2. 登录自己的 Codex 账号，回到应用点「连接 Codex」。
