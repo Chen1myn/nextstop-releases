@@ -1,6 +1,6 @@
 <p align="center"><img src="demo/app-icon.png" alt="下一站 App 图标" width="80" height="80"></p>
 <h1 align="center">下一站</h1>
-<p align="center"><strong>全流程 AI 自动化投简历</strong></p>
+<p align="center"><strong>全流程 AI 自动化投简历，永远不收使用者一毛钱</strong></p>
 
 Multi-Agent 帮你翻 BOSS 找岗位、对照简历挑匹配项。查公司时借鉴投行调研的路子，小公司也尽量把公开资料翻个底朝天。碰到值得投的岗位，就用「苏神式」话术，从你真做过的事里挑两句跟 HR 打招呼。
 
